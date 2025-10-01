@@ -1,0 +1,241 @@
+Comunidades y Ciudades Autonomas,Mes,Variacion
+Nacional,12,0.5
+Nacional,11,0.2
+Nacional,10,0.6
+Nacional,09,-0.6
+Nacional,08,0.0
+Nacional,07,-0.5
+Nacional,06,0.4
+Nacional,05,0.3
+Nacional,04,0.7
+Nacional,03,0.8
+Nacional,02,0.4
+Nacional,01,0.1
+Andalucia,12,0.5
+Andalucia,11,0.3
+Andalucia,10,0.7
+Andalucia,09,-0.5
+Andalucia,08,0.0
+Andalucia,07,-0.6
+Andalucia,06,0.3
+Andalucia,05,0.2
+Andalucia,04,0.8
+Andalucia,03,0.7
+Andalucia,02,0.3
+Andalucia,01,0.1
+Aragon,12,0.5
+Aragon,11,0.1
+Aragon,10,0.9
+Aragon,09,-0.8
+Aragon,08,0.1
+Aragon,07,-0.4
+Aragon,06,0.4
+Aragon,05,0.3
+Aragon,04,0.5
+Aragon,03,0.7
+Aragon,02,0.6
+Aragon,01,0.2
+Asturias,12,0.6
+Asturias,11,0.3
+Asturias,10,0.5
+Asturias,09,-0.8
+Asturias,08,0.3
+Asturias,07,-0.4
+Asturias,06,0.6
+Asturias,05,0.0
+Asturias,04,0.8
+Asturias,03,0.8
+Asturias,02,0.4
+Asturias,01,0.1
+Baleares,12,0.5
+Baleares,11,0.2
+Baleares,10,0.2
+Baleares,09,-0.7
+Baleares,08,0.3
+Baleares,07,-0.4
+Baleares,06,0.6
+Baleares,05,0.4
+Baleares,04,1.0
+Baleares,03,0.8
+Baleares,02,0.3
+Baleares,01,0.1
+Canarias,12,0.1
+Canarias,11,0.4
+Canarias,10,0.5
+Canarias,09,-0.6
+Canarias,08,0.2
+Canarias,07,-0.4
+Canarias,06,0.3
+Canarias,05,0.1
+Canarias,04,0.6
+Canarias,03,0.5
+Canarias,02,0.4
+Canarias,01,0.0
+Cantabria,12,0.5
+Cantabria,11,0.5
+Cantabria,10,0.6
+Cantabria,09,-0.9
+Cantabria,08,0.3
+Cantabria,07,-0.3
+Cantabria,06,0.2
+Cantabria,05,0.3
+Cantabria,04,0.8
+Cantabria,03,0.6
+Cantabria,02,0.2
+Cantabria,01,0.2
+Castilla y leon,12,0.5
+Castilla y leon,11,0.4
+Castilla y leon,10,0.7
+Castilla y leon,09,-0.7
+Castilla y leon,08,0.0
+Castilla y leon,07,-0.7
+Castilla y leon,06,0.3
+Castilla y leon,05,0.3
+Castilla y leon,04,0.7
+Castilla y leon,03,0.6
+Castilla y leon,02,0.3
+Castilla y leon,01,0.1
+Castilla la mancha,12,0.5
+Castilla la mancha,11,0.2
+Castilla la mancha,10,0.8
+Castilla la mancha,09,-0.5
+Castilla la mancha,08,-0.1
+Castilla la mancha,07,-0.7
+Castilla la mancha,06,0.3
+Castilla la mancha,05,0.1
+Castilla la mancha,04,0.8
+Castilla la mancha,03,0.7
+Castilla la mancha,02,0.4
+Castilla la mancha,01,0.1
+Catalunya,12,0.4
+Catalunya,11,0.3
+Catalunya,10,0.4
+Catalunya,09,-0.7
+Catalunya,08,0.1
+Catalunya,07,-0.4
+Catalunya,06,0.5
+Catalunya,05,0.3
+Catalunya,04,0.6
+Catalunya,03,0.9
+Catalunya,02,0.4
+Catalunya,01,0.1
+Comunitat Valenciana,12,0.4
+Comunitat Valenciana,11,0.4
+Comunitat Valenciana,10,0.5
+Comunitat Valenciana,09,-0.6
+Comunitat Valenciana,08,0.1
+Comunitat Valenciana,07,-0.5
+Comunitat Valenciana,06,0.4
+Comunitat Valenciana,05,0.3
+Comunitat Valenciana,04,0.6
+Comunitat Valenciana,03,0.8
+Comunitat Valenciana,02,0.4
+Comunitat Valenciana,01,0.0
+Extremadura,12,0.5
+Extremadura,11,0.0
+Extremadura,10,1.2
+Extremadura,09,-0.6
+Extremadura,08,0.1
+Extremadura,07,-0.9
+Extremadura,06,0.3
+Extremadura,05,0.3
+Extremadura,04,0.9
+Extremadura,03,0.6
+Extremadura,02,0.3
+Extremadura,01,0.1
+Galicia,12,0.4
+Galicia,11,0.3
+Galicia,10,0.8
+Galicia,09,-0.8
+Galicia,08,0.0
+Galicia,07,-0.5
+Galicia,06,0.3
+Galicia,05,0.2
+Galicia,04,0.8
+Galicia,03,0.7
+Galicia,02,0.2
+Galicia,01,0.2
+Madrid,12,0.5
+Madrid,11,0.1
+Madrid,10,0.7
+Madrid,09,-0.3
+Madrid,08,-0.1
+Madrid,07,-0.5
+Madrid,06,0.4
+Madrid,05,0.2
+Madrid,04,0.6
+Madrid,03,0.8
+Madrid,02,0.4
+Madrid,01,0.0
+Murcia,12,0.4
+Murcia,11,0.3
+Murcia,10,0.6
+Murcia,09,-0.6
+Murcia,08,-0.1
+Murcia,07,-0.7
+Murcia,06,0.2
+Murcia,05,0.4
+Murcia,04,0.6
+Murcia,03,0.7
+Murcia,02,0.3
+Murcia,01,0.4
+Navarra,12,0.5
+Navarra,11,-0.1
+Navarra,10,1.0
+Navarra,09,-1.0
+Navarra,08,-0.1
+Navarra,07,-0.1
+Navarra,06,0.5
+Navarra,05,0.4
+Navarra,04,0.5
+Navarra,03,1.0
+Navarra,02,0.4
+Navarra,01,-0.5
+Pais Vasco,12,0.6
+Pais Vasco,11,0.2
+Pais Vasco,10,0.6
+Pais Vasco,09,-0.7
+Pais Vasco,08,0.2
+Pais Vasco,07,-0.3
+Pais Vasco,06,0.3
+Pais Vasco,05,0.4
+Pais Vasco,04,0.8
+Pais Vasco,03,0.6
+Pais Vasco,02,0.6
+Pais Vasco,01,0.1
+La Rioja,12,0.4
+La Rioja,11,0.6
+La Rioja,10,0.6
+La Rioja,09,-1.0
+La Rioja,08,0.1
+La Rioja,07,-0.4
+La Rioja,06,0.4
+La Rioja,05,0.2
+La Rioja,04,0.8
+La Rioja,03,0.8
+La Rioja,02,0.2
+La Rioja,01,0.1
+Ceuta,12,0.6
+Ceuta,11,0.0
+Ceuta,10,0.7
+Ceuta,09,-0.7
+Ceuta,08,0.0
+Ceuta,07,-0.8
+Ceuta,06,0.5
+Ceuta,05,0.0
+Ceuta,04,0.9
+Ceuta,03,0.8
+Ceuta,02,-0.1
+Ceuta,01,0.2
+Melilla,12,0.5
+Melilla,11,0.1
+Melilla,10,1.3
+Melilla,09,-0.6
+Melilla,08,-0.2
+Melilla,07,-1.0
+Melilla,06,0.5
+Melilla,05,0.2
+Melilla,04,1.2
+Melilla,03,0.8
+Melilla,02,0.1
+Melilla,01,-0.2
